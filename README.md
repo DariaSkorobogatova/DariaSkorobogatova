@@ -1,4 +1,4 @@
-<h2> Hi! I'm Dasha, manual QA Engineer who is learning how to write automated tests on Python <span> ❤ </span> </h2>
+<h2> Hi! I'm Dasha, a QA Automation Engineer working with Python <span> ❤ </span> </h2>
 
 <div id="header" align="center">
   <img src="design/salem-saberhagen-salem-the-cat.gif" width="400"/>
@@ -7,8 +7,9 @@
 
 
 * ### Examples of my autotest projects
-    - ### <a target="_blank" href="https://github.com/DariaSkorobogatova/qa_guru_spoonacular_test_project">UI and API testing project for recipe site Spoonacular</a>
-    - ### <a target="_blank" href="https://github.com/DariaSkorobogatova/qa_guru_python_9_15">UI testing project for online book store Chitai-gorod</a>
+    - ### <a target="_blank" href="https://github.com/DariaSkorobogatova/pokeapi-autotests">An API testing project for PokeAPI, a public Pokemon API</a>
+    - ### <a target="_blank" href="https://github.com/DariaSkorobogatova/qa_guru_spoonacular_test_project">A UI and API testing project for Spoonacular, a recipe website</a>
+    - ### <a target="_blank" href="https://github.com/DariaSkorobogatova/qa_guru_python_9_15">A UI testing project for Chitai-Gorod, an online bookstore</a>
 <br>
 
 * ### My contacts
