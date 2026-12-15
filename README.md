@@ -1,7 +1,7 @@
 <h2> Hi! I'm Dasha, a QA Automation Engineer working with Python <span> ❤ </span> </h2>
 
 <div id="header" align="center">
-  <img src="design/photo_2026-12-12_22-35-58.jpg" width="400"/>
+  <img src="design/dino_rounded.png" width="400"/>
 </div>
 
 
