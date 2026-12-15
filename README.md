@@ -1,4 +1,4 @@
-<h2> Hi! I'm Dasha, a QA Automation Engineer working with Python <span> ❤ </span> </h2>
+<h2> Hi! I'm Dasha, a QA Automation Engineer working with Python <span> 🍀 </span> </h2>
 
 <div id="header" align="center">
   <img src="design/dino_random_v2.png" width="600"/>
